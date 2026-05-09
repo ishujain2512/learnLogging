@@ -1,0 +1,19 @@
+File: linko
+Build ID: 235992af97589c691d8cce10956c5e399d9f1d93
+Type: inuse_space
+Time: 2026-05-09 15:04:54 IST
+Duration: 30.02s, Total samples = 2.04MB 
+Showing nodes accounting for 2.04MB, 100% of 2.04MB total
+      flat  flat%   sum%        cum   cum%
+    2.04MB   100%   100%     2.04MB   100%  internal/bytealg.MakeNoZero
+         0     0%   100%     2.04MB   100%  main.(*server).handlerRedirect
+         0     0%   100%     2.04MB   100%  main.newServer.metricsMiddleware.func3
+         0     0%   100%     2.04MB   100%  main.newServer.newServer.requestID.func1.func5
+         0     0%   100%     2.04MB   100%  main.newServer.newServer.requestLogger.func2.func4
+         0     0%   100%     2.04MB   100%  net/http.(*ServeMux).ServeHTTP
+         0     0%   100%     2.04MB   100%  net/http.(*conn).serve
+         0     0%   100%     2.04MB   100%  net/http.HandlerFunc.ServeHTTP
+         0     0%   100%     2.04MB   100%  net/http.serverHandler.ServeHTTP
+         0     0%   100%     2.04MB   100%  strings.(*Builder).Grow
+         0     0%   100%     2.04MB   100%  strings.(*Builder).grow
+         0     0%   100%     2.04MB   100%  strings.Repeat

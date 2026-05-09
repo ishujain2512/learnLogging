@@ -1,0 +1,22 @@
+File: linko
+Build ID: 235992af97589c691d8cce10956c5e399d9f1d93
+Type: cpu
+Time: 2026-05-09 14:58:06 IST
+Duration: 30.02s, Total samples = 10600ms (35.31%)
+Showing nodes accounting for 10490ms, 98.96% of 10600ms total
+Dropped 62 nodes (cum <= 53ms)
+      flat  flat%   sum%        cum   cum%
+   10300ms 97.17% 97.17%    10310ms 97.26%  golang.org/x/crypto/blowfish.encryptBlock
+     190ms  1.79% 98.96%    10490ms 98.96%  golang.org/x/crypto/blowfish.ExpandKey
+         0     0% 98.96%    10500ms 99.06%  golang.org/x/crypto/bcrypt.GenerateFromPassword
+         0     0% 98.96%    10500ms 99.06%  golang.org/x/crypto/bcrypt.bcrypt
+         0     0% 98.96%    10500ms 99.06%  golang.org/x/crypto/bcrypt.expensiveBlowfishSetup
+         0     0% 98.96%    10500ms 99.06%  golang.org/x/crypto/bcrypt.newFromPassword
+         0     0% 98.96%    10500ms 99.06%  main.(*server).handlerRedirect
+         0     0% 98.96%    10500ms 99.06%  main.newServer.metricsMiddleware.func3
+         0     0% 98.96%    10510ms 99.15%  main.newServer.newServer.requestID.func1.func5
+         0     0% 98.96%    10510ms 99.15%  main.newServer.newServer.requestLogger.func2.func4
+         0     0% 98.96%    10500ms 99.06%  net/http.(*ServeMux).ServeHTTP
+         0     0% 98.96%    10550ms 99.53%  net/http.(*conn).serve
+         0     0% 98.96%    10510ms 99.15%  net/http.HandlerFunc.ServeHTTP
+         0     0% 98.96%    10510ms 99.15%  net/http.serverHandler.ServeHTTP
